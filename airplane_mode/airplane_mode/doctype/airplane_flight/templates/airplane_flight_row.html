@@ -1,0 +1,13 @@
+<div class=" border border" style="padding: 20px; ">
+	<div>  </div>
+	<a href="/{{ doc.route |e }}">{{ (doc.title or doc.name) |e }}</a>
+	<!-- <h1>{{ title |e }}</h1> -->
+	<ol>
+		<li>Airline: {{doc.airplane}}</li>
+		<li>{{source_airport_code}} -> {{destination_airport_code}}</li>
+		<li>{{date_of_departure}} | {{time_of_departure}}</li>
+		<li>Duration: {{doc.duration}}</li>
+	</ol>
+
+	<a class="btn btn-info" href="/ticket-booking/new?flight={{doc.name}}">View Flight </a>
+</div>

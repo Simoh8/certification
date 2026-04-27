@@ -1,0 +1,18 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+<h1>{{ title |e }}</h1>
+
+<h1>Flight Details</h1>
+<ol>
+    <li>Airline: {{doc.airplane}}</li>
+    <li>{{source_airport_code}} -> {{destination_airport_code}}</li>
+    <li>{{date_of_departure}} | {{time_of_departure}}</li>
+    <li>Duration: {{doc.duration}}</li>
+</ol>
+
+<a class="btn btn-info" href="/ticket-booking/new?flight={{doc.name}}">Book Flight </a>
+
+<!-- {{doc.route}} -->
+{% endblock %}
+

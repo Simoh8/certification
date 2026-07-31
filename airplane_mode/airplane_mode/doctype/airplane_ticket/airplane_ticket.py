@@ -19,8 +19,8 @@ class AirplaneTicket(Document):
 		
 		for x in addons:
 			totalz+=x.amount
-
-		self.total_amount=self.flight_price+totalz
+	
+		self.total_amount=int(self.flight_price)+totalz
 
 		seat_char = random.choice("ABCDE")
 		seat_num = str(random.randint(1, 99))

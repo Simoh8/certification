@@ -10,8 +10,11 @@
   "airline_details_section",
   "customer_care_number",
   "founding_year",
+  "is_published",
   "column_break_nyil",
-  "headquarters"
+  "headquarters",
+  "website",
+  "route"
  ],
  "fields": [
   {
@@ -42,17 +45,36 @@
    "in_list_view": 1,
    "label": "Headquarters",
    "reqd": 1
+  },
+  {
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "label": "Website",
+   "options": "URL"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_published",
+   "fieldtype": "Check",
+   "label": "Is Published"
+  },
+  {
+   "fieldname": "route",
+   "fieldtype": "Data",
+   "label": "Route"
   }
  ],
  "grid_page_length": 50,
+ "has_web_view": 1,
  "index_web_pages_for_search": 1,
+ "is_published_field": "is_published",
  "links": [
   {
    "link_doctype": "Airplane",
    "link_fieldname": "airline"
   }
  ],
- "modified": "2026-03-25 02:09:30.113346",
+ "modified": "2026-05-01 18:57:00.649193",
  "modified_by": "Administrator",
  "module": "airplane_mode",
  "name": "Airline",
@@ -72,6 +94,7 @@
    "write": 1
   }
  ],
+ "route": "http://development:8000",
  "row_format": "Dynamic",
  "rows_threshold_for_grid_search": 20,
  "sort_field": "creation",

@@ -1,0 +1,47 @@
+{% set airplane_doc = frappe.get_doc("Airplane", doc.airplane) %}
+{% set airline = frappe.get_doc("Airline", airplane_doc.airline) %}
+{{airline}}
+<div style="background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: 12px; padding: 1.25rem; position: relative; overflow: hidden; max-width: 480px;">
+  <div style="position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: #378ADD;"></div>
+  <div style="padding-left: 0.75rem;">
+
+    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+      <span style="font-size: 15px; font-weight: 500;">{{ airline.name }}</span>
+      <span style="font-size: 11px; font-weight: 500; background: #EAF3DE; color: #3B6D11; padding: 3px 10px; border-radius: 6px;">{{ doc.status }}</span>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 12px; margin: 14px 0;">
+      <div style="text-align: center;">
+        <p style="font-size: 20px; font-weight: 500; margin: 0;">{{ doc.source_airport_code }}</p>
+        <p style="font-size: 11px; color: #888; margin: 2px 0 0;">{{ doc.source_airport }}</p>
+      </div>
+      <div style="flex: 1; height: 0.5px; background: #ccc;"></div>
+      <div style="text-align: center;">
+        <p style="font-size: 20px; font-weight: 500; margin: 0;">{{ doc.destination_airport_code }}</p>
+        <p style="font-size: 11px; color: #888; margin: 2px 0 0;">{{ doc.destination_airport }}</p>
+      </div>
+    </div>
+
+    <div style="border-top: 0.5px solid #eee; padding-top: 12px; display: flex; gap: 16px;">
+      <div>
+        <p style="font-size: 11px; color: #888; margin: 0;">Date</p>
+        <p style="font-size: 13px; font-weight: 500; margin: 2px 0 0;">{{ doc.date_of_departure }}</p>
+      </div>
+      <div>
+        <p style="font-size: 11px; color: #888; margin: 0;">Departure</p>
+        <p style="font-size: 13px; font-weight: 500; margin: 2px 0 0;">{{ doc.time_of_departure }}</p>
+      </div>
+      <div>
+        <p style="font-size: 11px; color: #888; margin: 0;">Duration</p>
+        <p style="font-size: 13px; font-weight: 500; margin: 2px 0 0;">{{ doc.duration }}</p>
+      </div>
+    </div>
+
+    <div style="margin-top: 14px;">
+      <a href="/flights/{{ doc.name }}" style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; color: #378ADD; text-decoration: none; padding: 6px 14px; border: 0.5px solid #378ADD; border-radius: 6px;">
+        View Flight →
+      </a>
+    </div>
+
+  </div>
+</div>

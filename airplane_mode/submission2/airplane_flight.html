@@ -1,0 +1,61 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+
+{% set airplane_doc = frappe.get_doc("Airplane", doc.airplane) %}
+{% set airline = frappe.get_doc("Airline", airplane_doc.airline) %}
+
+<div class="flight-card">
+  <div class="accent-bar"></div>
+  <div class="card-inner">
+
+    <div class="card-header">
+      <div>
+        <p class="label">Airline</p>
+        <p class="airline">{{ airline.name }}</p>
+      </div>
+      <span class="status">{{ doc.status }}</span>
+    </div>
+
+    <div class="route">
+      <div class="airport">
+        <p class="code">{{ doc.source_airport_code }}</p>
+        <p class="name">{{ doc.source_airport }}</p>
+      </div>
+      <div class="line"></div>
+      <div class="airport">
+        <p class="code">{{ doc.destination_airport_code }}</p>
+        <p class="name">{{ doc.destination_airport }}</p>
+      </div>
+    </div>
+
+    <div class="meta">
+      <div><p class="label">Date</p><p class="value">{{ doc.date_of_departure }}</p></div>
+      <div><p class="label">Departure</p><p class="value">{{ doc.time_of_departure }}</p></div>
+      <div><p class="label">Duration</p><p class="value">{{ frappe.format(doc.duration, {"fieldtype": "Duration"}) }}</p></div>
+    </div>
+
+    <a class="book-btn" href="/ticket-booking/new?flight={{ doc.name }}">Book Flight</a>
+
+  </div>
+</div>
+
+<style>
+.flight-card { position: relative; border: 0.5px solid #ddd; border-radius: 12px; padding: 1.25rem; max-width: 480px; overflow: hidden; }
+.accent-bar { position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: #378ADD; }
+.card-inner { padding-left: 0.75rem; }
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.airline { font-size: 15px; font-weight: 500; margin: 0; }
+.status { font-size: 11px; font-weight: 500; background: #eaf3de; color: #3b6d11; padding: 3px 10px; border-radius: 4px; }
+.route { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+.airport { text-align: center; }
+.code { font-size: 20px; font-weight: 500; margin: 0; }
+.name { font-size: 11px; color: #888; margin: 2px 0 0; }
+.line { flex: 1; height: 0.5px; background: #ccc; }
+.meta { display: flex; gap: 16px; border-top: 0.5px solid #eee; padding-top: 12px; margin-bottom: 1rem; }
+.label { font-size: 11px; color: #888; margin: 0; }
+.value { font-size: 13px; font-weight: 500; margin: 2px 0 0; }
+.book-btn { display: inline-block; font-size: 13px; font-weight: 500; color: #378ADD; text-decoration: none; padding: 6px 14px; border: 0.5px solid #378ADD; border-radius: 6px; }
+.book-btn:hover { background: #378ADD; color: #fff; }
+</style>
+{% endblock %}

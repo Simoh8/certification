@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-08-16 23:40:43.925061",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_rzmy",
+  "crew_member",
+  "amended_from",
+  "column_break_pdnz",
+  "crew_name",
+  "role_in_flight"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_rzmy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Flight Crew",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "crew_member",
+   "fieldtype": "Link",
+   "label": "Crew Member",
+   "options": "Crew Member"
+  },
+  {
+   "fieldname": "column_break_pdnz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "crew_member.role",
+   "fieldname": "role_in_flight",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Role in Flight",
+   "options": "Pilot\nCo-Pilot\nAttendant"
+  },
+  {
+   "fetch_from": "crew_member.crew_full_name",
+   "fieldname": "crew_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Crew Name"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-08-16 23:54:04.186541",
+ "modified_by": "Administrator",
+ "module": "airplane_mode",
+ "name": "Flight Crew",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

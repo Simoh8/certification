@@ -18,5 +18,11 @@ class IntegrationTestAirplaneTicket(IntegrationTestCase):
 	Integration tests for AirplaneTicket.
 	Use this class for testing interactions between multiple components.
 	"""
-
 	pass
+
+	# def test_seat_taken(self):
+	# 	seat=self.name 
+	# 	seat="2W5"
+	
+		
+		

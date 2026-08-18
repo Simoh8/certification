@@ -1,0 +1,153 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "SHP-.####-.YYYY",
+ "creation": "2026-08-18 15:56:03.521591",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_d7ox",
+  "amended_from",
+  "shop_name",
+  "shop_number",
+  "airport",
+  "terminal",
+  "column_break_wtvo",
+  "shop_category",
+  "area_sq_ft",
+  "status",
+  "section_break_oigb",
+  "current_contract",
+  "column_break_vgmr",
+  "locationmap_reference",
+  "current_tenant",
+  "section_break_vluz",
+  "amenities"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_d7ox",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Airport Shop",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "shop_number",
+   "fieldtype": "Data",
+   "label": "Shop Number"
+  },
+  {
+   "fieldname": "shop_name",
+   "fieldtype": "Data",
+   "label": "Shop Name"
+  },
+  {
+   "fieldname": "airport",
+   "fieldtype": "Link",
+   "label": "Airport",
+   "options": "Airport"
+  },
+  {
+   "fieldname": "terminal",
+   "fieldtype": "Link",
+   "label": "Terminal",
+   "options": "Gate"
+  },
+  {
+   "fieldname": "column_break_wtvo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shop_category",
+   "fieldtype": "Link",
+   "label": "Shop Category",
+   "options": "Shop Category"
+  },
+  {
+   "fieldname": "area_sq_ft",
+   "fieldtype": "Float",
+   "label": "Area (sq ft)"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Vacant\nOccupied\nUnder Maintenance\nReserved"
+  },
+  {
+   "fieldname": "current_tenant",
+   "fieldtype": "Link",
+   "label": "Current Tenant",
+   "options": "Airport Shop Tenant"
+  },
+  {
+   "fieldname": "section_break_oigb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "current_contract",
+   "fieldtype": "Link",
+   "label": "Current Contract",
+   "options": "Airport Shop Lease Contract"
+  },
+  {
+   "fieldname": "locationmap_reference",
+   "fieldtype": "Data",
+   "label": "Location/Map Reference"
+  },
+  {
+   "fieldname": "column_break_vgmr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amenities",
+   "fieldtype": "Table",
+   "label": "Amenities",
+   "options": "Airport Shop Amenities"
+  },
+  {
+   "fieldname": "section_break_vluz",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-08-18 17:53:27.660879",
+ "modified_by": "Administrator",
+ "module": "Airport Shop Management",
+ "name": "Airport Shop",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "shop_name"
+}

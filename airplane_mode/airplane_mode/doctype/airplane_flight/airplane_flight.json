@@ -1,5 +1,6 @@
 {
  "actions": [],
+ "allow_bulk_edit": 1,
  "allow_guest_to_view": 1,
  "allow_rename": 1,
  "autoname": "format:{airplane}-{DD}-{YYYY}-{####}",
@@ -19,6 +20,8 @@
   "column_break_rdke",
   "destination_airport",
   "destination_airport_code",
+  "flight_crew_details_section",
+  "crew_details",
   "depature_details_section",
   "date_of_departure",
   "duration",
@@ -142,6 +145,17 @@
    "fieldtype": "Data",
    "label": "Route",
    "read_only": 1
+  },
+  {
+   "fieldname": "flight_crew_details_section",
+   "fieldtype": "Section Break",
+   "label": " Flight Crew Details"
+  },
+  {
+   "fieldname": "crew_details",
+   "fieldtype": "Table",
+   "label": "Crew Details",
+   "options": "Flight Crew"
   }
  ],
  "grid_page_length": 50,
@@ -153,9 +167,13 @@
   {
    "link_doctype": "Airplane Ticket",
    "link_fieldname": "flight"
+  },
+  {
+   "link_doctype": "User",
+   "link_fieldname": "email"
   }
  ],
- "modified": "2026-04-27 12:42:43.043301",
+ "modified": "2026-08-16 23:46:36.479277",
  "modified_by": "Administrator",
  "module": "airplane_mode",
  "name": "Airplane Flight",
@@ -174,6 +192,48 @@
    "share": 1,
    "submit": 1,
    "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Airport Authority Personnel",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Travel Agent",
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Flight Crew Member",
+   "share": 1
   }
  ],
  "route": "flights",

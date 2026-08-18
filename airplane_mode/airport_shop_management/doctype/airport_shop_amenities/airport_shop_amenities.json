@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "ASM-.YYYY-.####",
+ "creation": "2026-08-18 16:06:56.973613",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "amenity",
+  "capacityspecification",
+  "available",
+  "chargeable",
+  "column_break_xkfe",
+  "additional_charge",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "amenity",
+   "fieldtype": "Select",
+   "label": "Amenity",
+   "options": "Electricity\nWater Supply\nStorage Room\nAC\nSignage Space\nInternet/Wifi\nDrainage"
+  },
+  {
+   "default": "0",
+   "fieldname": "available",
+   "fieldtype": "Check",
+   "label": "Available"
+  },
+  {
+   "fieldname": "capacityspecification",
+   "fieldtype": "Data",
+   "label": "Capacity/Specification"
+  },
+  {
+   "fieldname": "column_break_xkfe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "chargeable",
+   "fieldtype": "Check",
+   "label": "Chargeable"
+  },
+  {
+   "fieldname": "additional_charge",
+   "fieldtype": "Currency",
+   "label": "Additional Charge"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-08-18 17:31:10.248821",
+ "modified_by": "Administrator",
+ "module": "Airport Shop Management",
+ "name": "Airport Shop Amenities",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

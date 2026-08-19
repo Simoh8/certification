@@ -164,13 +164,13 @@
    "read_only": 1
   },
   {
+   "fetch_from": "flight.gate_name",
    "fieldname": "gateterminal",
-   "fieldtype": "Link",
-   "label": "Gate/Terminal",
-   "options": "Gate"
+   "fieldtype": "Data",
+   "label": "Gate/Terminal"
   },
   {
-   "fetch_from": "gateterminal.gate_number",
+   "fetch_from": "flight.gate_number",
    "fieldname": "terminal",
    "fieldtype": "Data",
    "label": "Gate Number",
@@ -181,7 +181,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-08-17 18:19:10.550592",
+ "modified": "2026-08-18 19:14:05.223143",
  "modified_by": "Administrator",
  "module": "airplane_mode",
  "name": "Airplane Ticket",

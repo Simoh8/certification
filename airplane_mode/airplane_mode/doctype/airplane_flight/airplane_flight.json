@@ -11,9 +11,11 @@
   "section_break_i8ty",
   "airplane",
   "is_published",
+  "gate_name",
   "column_break_upgo",
   "status",
   "amended_from",
+  "gate_number",
   "airport_details_section",
   "source_airport",
   "source_airport_code",
@@ -156,6 +158,19 @@
    "fieldtype": "Table",
    "label": "Crew Details",
    "options": "Flight Crew"
+  },
+  {
+   "fieldname": "gate_name",
+   "fieldtype": "Link",
+   "label": "Gate Name",
+   "options": "Gate"
+  },
+  {
+   "fetch_from": "gate_name.gate_number",
+   "fieldname": "gate_number",
+   "fieldtype": "Data",
+   "label": "Gate Number",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
@@ -169,11 +184,11 @@
    "link_fieldname": "flight"
   },
   {
-   "link_doctype": "User",
-   "link_fieldname": "email"
+   "link_doctype": "Gate",
+   "link_fieldname": "gate_number"
   }
  ],
- "modified": "2026-08-16 23:46:36.479277",
+ "modified": "2026-08-18 19:18:30.492766",
  "modified_by": "Administrator",
  "module": "airplane_mode",
  "name": "Airplane Flight",
@@ -241,5 +256,6 @@
  "rows_threshold_for_grid_search": 20,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "airplane"
 }

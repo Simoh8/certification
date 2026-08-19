@@ -6,4 +6,6 @@ from frappe.model.document import Document
 
 
 class Airport(Document):
-	pass
+
+    def validate(self):
+        self.airport_name = f"{self.city} {self.code} {self.country}"

@@ -15,6 +15,7 @@
   "payment_date",
   "payment_method",
   "status",
+  "terms_and_conditions",
   "column_break_ykqk",
   "shop",
   "due_date",
@@ -46,10 +47,12 @@
    "options": "Airport Shop Lease Contract"
   },
   {
+   "fetch_from": "lease_contract.tenant",
    "fieldname": "tenant",
-   "fieldtype": "Link",
+   "fieldtype": "Data",
    "label": "Tenant",
-   "options": "Airport Shop Tenant"
+   "options": "Airport Shop Tenant",
+   "read_only": 1
   },
   {
    "fieldname": "payment_for_month",
@@ -78,10 +81,12 @@
    "fieldtype": "Column Break"
   },
   {
+   "fetch_from": "lease_contract.shop",
    "fieldname": "shop",
-   "fieldtype": "Link",
+   "fieldtype": "Data",
    "label": "Shop",
-   "options": "Airport Shop"
+   "options": "Airport Shop",
+   "read_only": 1
   },
   {
    "fieldname": "due_date",
@@ -94,6 +99,7 @@
    "label": "Rent Amount"
   },
   {
+   "fetch_from": "lease_contract.penaltylate_fee_clause",
    "fieldname": "late_fee",
    "fieldtype": "Currency",
    "label": "Late Fee"
@@ -114,13 +120,19 @@
    "fieldtype": "Check",
    "label": "Receipt Printed",
    "read_only": 1
+  },
+  {
+   "fieldname": "terms_and_conditions",
+   "fieldtype": "Link",
+   "label": "Terms And Conditions ",
+   "options": "Terms and Conditions"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-08-18 17:19:00.719208",
+ "modified": "2026-08-19 11:16:53.044829",
  "modified_by": "Administrator",
  "module": "Airport Shop Management",
  "name": "Airport Shop Rent Payment",
@@ -145,5 +157,6 @@
  "rows_threshold_for_grid_search": 20,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "tenant"
 }

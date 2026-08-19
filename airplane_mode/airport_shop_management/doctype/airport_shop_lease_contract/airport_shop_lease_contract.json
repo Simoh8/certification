@@ -156,8 +156,13 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
- "links": [],
- "modified": "2026-08-18 17:18:35.929647",
+ "links": [
+  {
+   "link_doctype": "Airport Shop Rent Payment",
+   "link_fieldname": "lease_contract"
+  }
+ ],
+ "modified": "2026-08-19 11:11:27.124259",
  "modified_by": "Administrator",
  "module": "Airport Shop Management",
  "name": "Airport Shop Lease Contract",
@@ -182,5 +187,6 @@
  "rows_threshold_for_grid_search": 20,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "shop"
 }

@@ -146,23 +146,21 @@ app_license = "mit"
 # ---------------
 
 scheduler_events = {
-    ""
-
 	"all": [
-		"airplane_mode.tasks.all"
+		"airplane_mode.tasks.send_rent_reminders"
 	],
-	"daily": [
-		"airplane_mode.tasks.daily"
-	],
-	"hourly": [
-		"airplane_mode.tasks.hourly"
-	],
-	"weekly": [
-		"airplane_mode.tasks.weekly"
-	],
-	"monthly": [
-		"airplane_mode.tasks.monthly"
-	],
+	# "daily": [
+	# 	"airplane_mode.tasks.daily"
+	# ],
+	# "hourly": [
+	# 	"airplane_mode.tasks.hourly"
+	# ],
+	# "weekly": [
+	# 	"airplane_mode.tasks.weekly"
+	# ],
+	# "monthly": [
+	# 	"airplane_mode.tasks.monthly"
+	# ],
 }
 
 # Testing

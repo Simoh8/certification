@@ -147,7 +147,7 @@ app_license = "mit"
 
 scheduler_events = {
 	"all": [
-		"airplane_mode.tasks.send_rent_reminders"
+		"airplane_mode.tasks.tasks.send_rent_reminders"
 	],
 	# "daily": [
 	# 	"airplane_mode.tasks.daily"
